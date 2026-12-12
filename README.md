@@ -1,0 +1,15 @@
+# 사이퍼즈 컴 · 웹 체험판
+
+[모의 밴픽 체험하기](https://presentjay.github.io/cyphers-companion-site/) · [캐릭터별 역할 검색](https://presentjay.github.io/cyphers-companion-site/#heroes)
+
+공식전 예시에서 아이작을 밴하거나 일반전 예시에서 웨슬리의 궁극기를 바꿔 보세요. 상황에 따라 후보와 보완할 역할이 달라집니다.
+
+- 캐릭터 85명과 궁극기별 역할 139개를 이름과 역할로 검색할 수 있습니다.
+- 웹에서는 고정된 예시만 다룹니다. 게임 화면을 읽거나 사용자 설정을 수집하지 않습니다.
+- Windows 앱은 비공개 테스트 중입니다.
+
+## 출처
+
+[네오플 오픈 API](https://developers.neople.co.kr/)의 [사이퍼즈 캐릭터 정보](https://developers.neople.co.kr/contents/apiDocs/cyphers)를 사용합니다. 초상화는 공식 이미지 서버에서 불러옵니다. 캐릭터와 이미지의 권리는 해당 권리자에게 있습니다.
+
+비공식 팬 프로젝트입니다. 네오플이나 넥슨이 제공하거나 보증하는 서비스가 아닙니다.
