@@ -6,7 +6,7 @@
 
 - 캐릭터 85명과 궁극기별 역할 139개를 이름과 역할로 검색할 수 있습니다.
 - 웹에서는 고정된 예시만 다룹니다. 게임 화면을 읽거나 사용자 설정을 수집하지 않습니다.
-- [Windows 0.5.3 시험판 다운로드](https://github.com/PresentJay/cyphers-companion-site/releases/tag/v0.5.3-preview.1) · 전적 수첩에서 사이퍼즈 닉네임을 입력해 사용하세요.
+- [Windows 0.5.4 시험판 다운로드](https://github.com/PresentJay/cyphers-companion-site/releases/tag/v0.5.4-preview.1) · 첫 온라인 실행에 기기를 등록합니다. 전적 수첩에서 공개 닉네임을 입력하세요. 0.5.3은 업데이트가 필요합니다.
 
 ## 출처
 
