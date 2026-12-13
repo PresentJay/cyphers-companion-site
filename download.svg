@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="64" viewBox="0 0 336 64" role="img" aria-label="Windows 설치판 다운로드">
+<rect width="336" height="64" rx="14" fill="#9bfabf"/>
+<path d="M39 20v16m-7-7 7 7 7-7M28 38v6h22v-6" fill="none" stroke="#0b2022" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="40" fill="#0b2022" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="20" font-weight="700">Windows 설치판 다운로드</text>
+</svg>
