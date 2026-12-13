@@ -5,7 +5,7 @@
   <strong>Windows x64 · 0.7.3 Preview 1</strong> · 74.3 MiB · 자동 업데이트 지원
 </p>
 <p align="center">
-  <a href="https://presentjay.github.io/cyphers-companion-site/">설치 없이 체험</a>　·　
+  <a href="https://presentjay.github.io/cyphers-companion-site/#heroes">캐릭터별 역할 검색</a>　·　
   <a href="https://github.com/PresentJay/cyphers-companion-site/releases/download/v0.7.3-preview.1/Cyphers-Companion-0.7.3-Portable-x64.zip">휴대용 ZIP</a>　·　
   <a href="https://github.com/PresentJay/cyphers-companion-site/releases">모든 버전</a>
 </p>
@@ -18,13 +18,9 @@
 
 > 코드 서명이 없는 시험판이라 Windows에서 경고가 뜰 수 있어요. [릴리즈 파일과 SHA-256 확인](https://github.com/PresentJay/cyphers-companion-site/releases/tag/v0.7.3-preview.1) · 휴대용 ZIP은 자동 시작과 자동 업데이트를 지원하지 않아요.
 
-## 아이작이 밴되면?
+## 전적 수첩
 
-[![웹 모의 밴픽 예시. 밴 전에는 아이작과 휴톤이 동급이고, 아이작이 밴되면 전방에 휴톤과 제어에 리사가 남습니다.](./draft.png)](https://presentjay.github.io/cyphers-companion-site/#demo)
-
-[웹에서 직접 밴 바꿔 보기](https://presentjay.github.io/cyphers-companion-site/#demo) · [캐릭터 85명의 궁극기별 역할 검색](https://presentjay.github.io/cyphers-companion-site/#heroes)
-
-웹에서는 고정된 예시로 체험해요. Windows 앱의 **전적 수첩 → 전술실**에서는 픽과 밴을 직접 입력할 수 있어요. 공식전 조합 기록은 최근 30일 동안 같은 조건으로 30판 이상 모였을 때 표시돼요.
+전술실에서 픽과 밴을 직접 입력하면 내 캐릭터 풀에서 후보를 비교할 수 있어요. 공식전 조합 기록은 최근 30일간 같은 조건으로 30판 이상 모였을 때 표시돼요.
 
 <details>
 <summary>화면 인식과 전적 조회 범위</summary>

@@ -15,35 +15,6 @@ function portrait(name) {
   box.append(img);
   return box;
 }
-let ranked = true, changed = false;
-function renderDemo() {
-  el('rank').setAttribute('aria-pressed',ranked);
-  el('normal').setAttribute('aria-pressed',!ranked);
-  el('state').textContent = ranked
-    ? '왼쪽 미아  /  오른쪽 시바  ·  ' + (changed?'아이작 밴':'밴 전')
-    : '아군 휴톤  /  웨슬리 ' + (changed?'2궁 · 컨트롤러':'1궁 · 레인저');
-  const picks = ranked
-    ? changed ? [['휴톤','전방 보강'],['리사','제어 지원']] : [['아이작','전방 보강'],['휴톤','전방 보강']]
-    : changed ? [['미아','원거리 공성']] : [['리사','제어 지원']];
-  el('picks').replaceChildren(...picks.map(([name,reason],i)=>{
-    const row = document.createElement('div');
-    row.className = 'pick';
-    const label = document.createElement('strong');
-    label.textContent = name+' 1궁';
-    const tag = document.createElement('span');
-    tag.textContent = (i && changed?'대안 · ':'') + reason;
-    row.append(portrait(name),label,tag);
-    return row;
-  }));
-  el('why').textContent = ranked
-    ? changed ? '아이작이 밴돼 휴톤이 남았어요. 제어가 필요하면 리사도 고려하세요.' : '양쪽 모두 전방을 보강할 수 있어요. 두 후보는 동급입니다.'
-    : changed ? '웨슬리가 제어를 맡으니 미아로 원거리 공성을 보완해 보세요.' : '웨슬리가 원거리 화력을 맡으니 리사로 제어를 더해 보세요.';
-  el('change').textContent = ranked ? changed?'밴 전으로 돌아가기':'아이작 밴 적용' : changed?'웨슬리 1궁으로 변경':'웨슬리 2궁으로 변경';
-}
-el('rank').onclick = ()=>{ranked=true; changed=false; renderDemo()};
-el('normal').onclick = ()=>{ranked=false; changed=false; renderDemo()};
-el('change').onclick = ()=>{changed=!changed; renderDemo()};
-renderDemo();
 let role='전체',page=0;
 const size=12;
 const normalize = text=>text.replace(/\s/g,'').toLowerCase().replace('시바포','시바').replace(/^j$/,'제이');
