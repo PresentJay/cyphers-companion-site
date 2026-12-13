@@ -12,7 +12,7 @@
 
 ## 처음이라면
 
-1. **[설치 파일 받기](https://github.com/PresentJay/cyphers-companion-site/releases/download/v0.7.3-preview.1/Cyphers-Companion-0.7.3-Setup-x64.exe)**를 누르고 다운로드한 EXE 파일을 실행하세요. Windows 로그인 시 자동 시작은 설치 마지막 단계에서 끌 수 있어요.
+1. [설치 파일 받기](https://github.com/PresentJay/cyphers-companion-site/releases/download/v0.7.3-preview.1/Cyphers-Companion-0.7.3-Setup-x64.exe)를 누르고 다운로드한 EXE 파일을 실행하세요. Windows 로그인 시 자동 시작은 설치 마지막 단계에서 끌 수 있어요.
 2. **내 풀**에서 자주 쓰는 캐릭터와 궁극기를 골라 두세요. 트레이 아이콘을 두 번 누르면 홈이 열려요.
 3. **사이퍼즈를 실행하세요.** 트레이에서 대기하다 게임이 켜지면 본체가 실행돼요. 픽 화면에 들어가면 단축키 없이 후보를 보여 줘요.
 
