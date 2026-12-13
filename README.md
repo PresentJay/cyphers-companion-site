@@ -1,22 +1,24 @@
 <h1 align="center"><img src="./mark.svg" width="34" alt=""> 사이퍼즈 컴</h1>
 <p align="center">밴으로 첫 픽이 막혔을 때, 내가 할 수 있는 캐릭터에서 다음 픽을 찾아보세요.</p>
 <p align="center">
-  <a href="https://github.com/PresentJay/cyphers-companion-site/releases/download/v0.7.4-preview.1/Cyphers-Companion-0.7.4-Setup-x64.exe"><img src="./download.svg" width="336" alt="Windows 설치판 다운로드"></a><br>
-  <strong>Windows x64 · 0.7.4 Preview 1</strong> · 74.3 MiB · 자동 업데이트 지원
+  <a href="https://github.com/PresentJay/cyphers-companion-site/releases/download/v0.7.5-preview.1/Cyphers-Companion-0.7.5-Setup-x64.exe"><img src="./download.svg" width="336" alt="Windows 설치판 다운로드"></a><br>
+  <strong>Windows x64 · 0.7.5 Preview 1</strong> · 74.3 MiB · 자동 업데이트 지원
 </p>
 <p align="center">
   <a href="https://presentjay.github.io/cyphers-companion-site/#heroes">캐릭터별 역할 검색</a>　·　
-  <a href="https://github.com/PresentJay/cyphers-companion-site/releases/download/v0.7.4-preview.1/Cyphers-Companion-0.7.4-Portable-x64.zip">휴대용 ZIP</a>　·　
+  <a href="https://github.com/PresentJay/cyphers-companion-site/releases/download/v0.7.5-preview.1/Cyphers-Companion-0.7.5-Portable-x64.zip">휴대용 ZIP</a>　·　
   <a href="https://github.com/PresentJay/cyphers-companion-site/releases">모든 버전</a>
 </p>
 
 ## 처음이라면
 
-1. [설치 파일 받기](https://github.com/PresentJay/cyphers-companion-site/releases/download/v0.7.4-preview.1/Cyphers-Companion-0.7.4-Setup-x64.exe)를 누르고 다운로드한 EXE 파일을 실행하세요. Windows 로그인 시 자동 시작은 설치 마지막 단계에서 끌 수 있어요.
+1. [설치 파일 받기](https://github.com/PresentJay/cyphers-companion-site/releases/download/v0.7.5-preview.1/Cyphers-Companion-0.7.5-Setup-x64.exe)를 누르고 다운로드한 EXE 파일을 실행하세요. Windows 로그인 시 자동 시작은 설치 마지막 단계에서 끌 수 있어요.
 2. 트레이 아이콘을 두 번 눌러 **내 전적**을 여세요. 닉네임을 입력하고 내 경기를 누르거나, 내 풀 설정에서 자주 쓰는 캐릭터와 궁극기를 고를 수 있어요. 둘 다 선택 사항이에요.
 3. **사이퍼즈를 실행하세요.** 트레이에서 대기하다 게임이 켜지면 본체가 실행돼요. 픽 화면에 들어가면 단축키 없이 후보를 보여 줘요.
 
-> 코드 서명이 없는 시험판이라 Windows에서 경고가 뜰 수 있어요. [릴리즈 파일과 SHA-256 확인](https://github.com/PresentJay/cyphers-companion-site/releases/tag/v0.7.4-preview.1) · 휴대용 ZIP은 자동 시작과 자동 업데이트를 지원하지 않아요.
+> 코드 서명이 없는 시험판이라 Windows에서 경고가 뜰 수 있어요. [릴리즈 파일과 SHA-256 확인](https://github.com/PresentJay/cyphers-companion-site/releases/tag/v0.7.5-preview.1) · 휴대용 ZIP은 자동 시작과 자동 업데이트를 지원하지 않아요.
+
+**오버레이가 안 보인다면** 전체창 모드로 전환하고 내 전적 오른쪽 위 **진단**에서 게임 감지와 카드 표시 단계를 확인하세요.
 
 ## 전적 수첩
 
